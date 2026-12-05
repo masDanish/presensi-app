@@ -1,0 +1,38 @@
+title = "Login"
+url = "/login"
+layout = "default"
+is_hidden = 0
+
+[session]
+security = "guest"
+redirect = "presensi"
+
+[account]
+redirect = "presensi"
+paramCode = "code"
+==
+<div class="auth-wrap">
+    <div class="auth-card">
+        <div class="brand-logo">⏱</div>
+        <h1>Presensi Pegawai</h1>
+        <p class="sub">Masuk dengan akun yang diberikan admin</p>
+
+        {% flash %}
+            <div class="alert-x alert-{{ type }}">{{ message }}</div>
+        {% endflash %}
+
+        <form data-request="account::onSignin" data-request-flash>
+            <div class="field">
+                <label for="login">Email</label>
+                <input type="text" id="login" name="login" placeholder="nama@perusahaan.com" autocomplete="username" required>
+            </div>
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn-main">Masuk</button>
+        </form>
+
+        <p class="auth-foot">Lupa password? Hubungi admin.</p>
+    </div>
+</div>

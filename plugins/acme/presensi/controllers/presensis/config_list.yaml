@@ -1,0 +1,12 @@
+title: Rekap Presensi
+list: $/acme/presensi/models/presensi/columns.yaml
+modelClass: Acme\Presensi\Models\Presensi
+recordUrl: acme/presensi/presensis/update/:id
+noRecordsMessage: Belum ada data
+recordsPerPage: 20
+showSetup: true
+showCheckboxes: true
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: Cari...

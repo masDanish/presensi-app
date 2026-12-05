@@ -1,0 +1,17 @@
+fields:
+    pegawai:
+        label: Pegawai
+        type: relation
+        nameFrom: nama
+    tanggal:
+        label: Tanggal
+        type: datepicker
+        mode: date
+    jam_masuk:
+        label: Jam Masuk
+        type: text
+        span: left
+    jam_pulang:
+        label: Jam Pulang
+        type: text
+        span: right

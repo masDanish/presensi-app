@@ -1,0 +1,13 @@
+columns:
+    pegawai:
+        label: Pegawai
+        relation: pegawai
+        select: nama
+        searchable: true
+    tanggal:
+        label: Tanggal
+        type: date
+    jam_masuk:
+        label: Jam Masuk
+    jam_pulang:
+        label: Jam Pulang

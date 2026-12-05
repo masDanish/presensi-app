@@ -1,0 +1,10 @@
+name: Rekap Presensi
+form: $/acme/presensi/models/presensi/fields.yaml
+modelClass: Acme\Presensi\Models\Presensi
+defaultRedirect: acme/presensi/presensis
+create:
+    redirect: 'acme/presensi/presensis/update/:id'
+    redirectClose: acme/presensi/presensis
+update:
+    redirect: acme/presensi/presensis
+    redirectClose: acme/presensi/presensis

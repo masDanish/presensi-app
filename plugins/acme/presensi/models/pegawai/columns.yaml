@@ -1,0 +1,13 @@
+columns:
+    nip:
+        label: NIP
+        searchable: true
+    nama:
+        label: Nama
+        searchable: true
+    jabatan:
+        label: Jabatan
+    user:
+        label: Akun
+        relation: user
+        select: email

@@ -1,0 +1,12 @@
+title: Data Pegawai
+list: $/acme/presensi/models/pegawai/columns.yaml
+modelClass: Acme\Presensi\Models\Pegawai
+recordUrl: acme/presensi/pegawais/update/:id
+noRecordsMessage: Belum ada data
+recordsPerPage: 20
+showSetup: true
+showCheckboxes: true
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: Cari...

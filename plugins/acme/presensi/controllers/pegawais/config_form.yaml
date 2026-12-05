@@ -1,0 +1,10 @@
+name: Data Pegawai
+form: $/acme/presensi/models/pegawai/fields.yaml
+modelClass: Acme\Presensi\Models\Pegawai
+defaultRedirect: acme/presensi/pegawais
+create:
+    redirect: 'acme/presensi/pegawais/update/:id'
+    redirectClose: acme/presensi/pegawais
+update:
+    redirect: acme/presensi/pegawais
+    redirectClose: acme/presensi/pegawais

@@ -1,0 +1,19 @@
+fields:
+    nip:
+        label: NIP
+        type: text
+        span: left
+    nama:
+        label: Nama Pegawai
+        type: text
+        span: right
+    jabatan:
+        label: Jabatan
+        type: text
+        span: left
+    user:
+        label: Akun Login
+        type: relation
+        nameFrom: email
+        emptyOption: '-- Pilih akun --'
+        span: right

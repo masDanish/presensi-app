@@ -1,0 +1,7 @@
+v1.0.1: Initialize plugin.
+v1.0.2:
+    - Membuat tabel pegawai
+    - create_pegawais_table.php
+v1.0.3:
+    - Membuat tabel presensi
+    - create_presensis_table.php

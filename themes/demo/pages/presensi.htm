@@ -1,0 +1,35 @@
+title = "Presensi"
+url = "/presensi"
+layout = "default"
+is_hidden = 0
+
+[session]
+security = "user"
+redirect = "login"
+
+[account]
+redirect = "login"
+paramCode = "code"
+
+[presensiForm]
+==
+<div class="app-shell">
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-logo">⏱</div>
+            <span>Presensi</span>
+        </div>
+        <div class="topbar-right">
+            <span class="who">{{ user.name ?: user.email }}</span>
+            <a href="#" class="btn-logout"
+               data-request="session::onLogout"
+               data-request-data="redirect: '/login'">Keluar</a>
+        </div>
+    </header>
+
+    {% flash %}
+        <div class="alert-x alert-{{ type }}">{{ message }}</div>
+    {% endflash %}
+
+    {% component 'presensiForm' %}
+</div>
